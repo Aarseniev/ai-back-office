@@ -1,0 +1,6307 @@
+{
+ "set": "dev",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "documents": 26,
+ "values": 1026,
+ "right": 1022,
+ "type_right": 26,
+ "wrong_and_marked": 3,
+ "wrong_and_not_marked": 1,
+ "documents_without_marks": 23,
+ "of_these_fully_right": 22,
+ "documents_fully_right": 24,
+ "seconds_median": 3.7,
+ "seconds_95": 10.98,
+ "usd_per_document": 0.00127,
+ "groups": {
+  "cv": {
+   "documents": 4,
+   "values": 76,
+   "right": 76
+  },
+  "invoice": {
+   "documents": 10,
+   "values": 254,
+   "right": 251
+  },
+  "receipt": {
+   "documents": 8,
+   "values": 148,
+   "right": 147
+  },
+  "statement": {
+   "documents": 4,
+   "values": 548,
+   "right": 548
+  },
+  "digital": {
+   "documents": 11,
+   "values": 589,
+   "right": 589
+  },
+  "docx": {
+   "documents": 1,
+   "values": 24,
+   "right": 24
+  },
+  "photo": {
+   "documents": 3,
+   "values": 62,
+   "right": 62
+  },
+  "poor": {
+   "documents": 4,
+   "values": 82,
+   "right": 79
+  },
+  "scan": {
+   "documents": 7,
+   "values": 269,
+   "right": 268
+  }
+ },
+ "wrong_fields": {
+  "tax_id": 1,
+  "lines.quantity": 1,
+  "lines.unit_price": 1,
+  "lines.description": 1
+ },
+ "docs": [
+  {
+   "file": "invoice-01.pdf",
+   "look": "digital",
+   "kind": "invoice",
+   "seconds": 3.23,
+   "usd": 0.0006808000000000001,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-02.pdf",
+   "look": "digital",
+   "kind": "invoice",
+   "seconds": 4.01,
+   "usd": 0.0007701,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-03.pdf",
+   "look": "scan",
+   "kind": "invoice",
+   "seconds": 4.63,
+   "usd": 0.0014107,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-04.jpg",
+   "look": "poor",
+   "kind": "invoice",
+   "seconds": 6.75,
+   "usd": 0.0017009,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": true,
+   "issues": {
+    "tax_id": [
+     "A second reading says DE000612345.",
+     "Hard to read in the document."
+    ]
+   }
+  },
+  {
+   "file": "invoice-05.jpg",
+   "look": "photo",
+   "kind": "invoice",
+   "seconds": 3.75,
+   "usd": 0.001582,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-06.pdf",
+   "look": "scan",
+   "kind": "invoice",
+   "seconds": 4.06,
+   "usd": 0.0017664,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-07.pdf",
+   "look": "digital",
+   "kind": "invoice",
+   "seconds": 3.71,
+   "usd": 0.0008497000000000001,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-08.pdf",
+   "look": "digital",
+   "kind": "invoice",
+   "seconds": 3.64,
+   "usd": 0.0008477000000000001,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-09.pdf",
+   "look": "scan",
+   "kind": "invoice",
+   "seconds": 4.29,
+   "usd": 0.0014722,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "invoice-10.jpg",
+   "look": "poor",
+   "kind": "invoice",
+   "seconds": 5.08,
+   "usd": 0.0015619000000000002,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax_id",
+     "ok": false,
+     "flagged": true,
+     "got": "",
+     "want": "00-7741203"
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "due_date",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "po_number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "shipping",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 0,
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": false,
+     "flagged": true,
+     "got": "1",
+     "want": "8"
+    },
+    {
+     "field": "lines.unit_price",
+     "row": 1,
+     "ok": false,
+     "flagged": true,
+     "got": "392.00",
+     "want": "49.00"
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": true
+    }
+   ],
+   "got_kind": "invoice",
+   "flagged": true,
+   "issues": {
+    "tax_id": [
+     "A second reading says 86-7741203."
+    ],
+    "lines.1.unit_price": [
+     "A second reading says nothing."
+    ],
+    "date": [
+     "Hard to read in the document."
+    ],
+    "due_date": [
+     "Hard to read in the document."
+    ],
+    "subtotal": [
+     "Hard to read in the document."
+    ],
+    "total": [
+     "Hard to read in the document."
+    ],
+    "lines": [
+     "Hard to read in the document."
+    ],
+    "currency": [
+     "Hard to read in the document."
+    ]
+   }
+  },
+  {
+   "file": "receipt-01.jpg",
+   "look": "photo",
+   "kind": "receipt",
+   "seconds": 3.36,
+   "usd": 0.0011153,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-02.pdf",
+   "look": "scan",
+   "kind": "receipt",
+   "seconds": 3.07,
+   "usd": 0.0010709,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": false,
+     "flagged": false,
+     "got": "Unleaded gal",
+     "want": "Unleaded 12.418 gal"
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-03.jpg",
+   "look": "poor",
+   "kind": "receipt",
+   "seconds": 3.37,
+   "usd": 0.0011562999999999999,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-04.pdf",
+   "look": "digital",
+   "kind": "receipt",
+   "seconds": 4.14,
+   "usd": 0.0008571000000000001,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-05.pdf",
+   "look": "scan",
+   "kind": "receipt",
+   "seconds": 4.28,
+   "usd": 0.0015362000000000002,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-06.jpg",
+   "look": "photo",
+   "kind": "receipt",
+   "seconds": 3.61,
+   "usd": 0.0012228,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-07.pdf",
+   "look": "digital",
+   "kind": "receipt",
+   "seconds": 3.19,
+   "usd": 0.0007147,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "receipt-08.jpg",
+   "look": "poor",
+   "kind": "receipt",
+   "seconds": 3.43,
+   "usd": 0.0011221,
+   "fields": [
+    {
+     "field": "supplier",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "number",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "date",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "payment",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "category",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "subtotal",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "discount",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tax",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "tip",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "total",
+     "ok": true,
+     "flagged": true
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.quantity",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "receipt",
+   "flagged": true,
+   "issues": {
+    "total": [
+     "Hard to read in the document."
+    ],
+    "tip": [
+     "Hard to read in the document."
+    ]
+   }
+  },
+  {
+   "file": "cv-01.pdf",
+   "look": "digital",
+   "kind": "cv",
+   "seconds": 2.7,
+   "usd": 0.000638,
+   "fields": [
+    {
+     "field": "name",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "email",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "phone",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "location",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "title",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "skills",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "languages",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "education",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "cv",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "cv-02.pdf",
+   "look": "digital",
+   "kind": "cv",
+   "seconds": 2.02,
+   "usd": 0.0005915,
+   "fields": [
+    {
+     "field": "name",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "email",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "phone",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "location",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "title",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "skills",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "languages",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "education",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "cv",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "cv-03.pdf",
+   "look": "scan",
+   "kind": "cv",
+   "seconds": 2.98,
+   "usd": 0.0010639,
+   "fields": [
+    {
+     "field": "name",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "email",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "phone",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "location",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "title",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "skills",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "languages",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "education",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "cv",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "cv-04.docx",
+   "look": "docx",
+   "kind": "cv",
+   "seconds": 2.82,
+   "usd": 0.0004469000000000001,
+   "fields": [
+    {
+     "field": "name",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "email",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "phone",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "location",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "title",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "skills",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "languages",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "education",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.role",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.company",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.start",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.end",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "cv",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "statement-01.pdf",
+   "look": "digital",
+   "kind": "statement",
+   "seconds": 7.46,
+   "usd": 0.0014988,
+   "fields": [
+    {
+     "field": "bank",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "account",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "start",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "end",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "opening",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "closing",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "statement",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "statement-02.pdf",
+   "look": "scan",
+   "kind": "statement",
+   "seconds": 10.98,
+   "usd": 0.0037668,
+   "fields": [
+    {
+     "field": "bank",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "account",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "start",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "end",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "opening",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "closing",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "statement",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "statement-03.pdf",
+   "look": "digital",
+   "kind": "statement",
+   "seconds": 11.77,
+   "usd": 0.0024898000000000003,
+   "fields": [
+    {
+     "field": "bank",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "account",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "start",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "end",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "opening",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "closing",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 14,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 15,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 16,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 17,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 18,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 19,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 20,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 21,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 22,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 22,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 22,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 22,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 22,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 23,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 23,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 23,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 23,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 23,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 24,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 24,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 24,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 24,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 24,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 25,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 25,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 25,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 25,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 25,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 26,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 26,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 26,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 26,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 26,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 27,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 27,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 27,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 27,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 27,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 28,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 28,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 28,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 28,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 28,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 29,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 29,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 29,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 29,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 29,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 30,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 30,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 30,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 30,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 30,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 31,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 31,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 31,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 31,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 31,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 32,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 32,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 32,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 32,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 32,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 33,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 33,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 33,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 33,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 33,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 34,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 34,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 34,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 34,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 34,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 35,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 35,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 35,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 35,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 35,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 36,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 36,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 36,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 36,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 36,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 37,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 37,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 37,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 37,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 37,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 38,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 38,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 38,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 38,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 38,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 39,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 39,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 39,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 39,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 39,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 40,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 40,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 40,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 40,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 40,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 41,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 41,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 41,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 41,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 41,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 42,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 42,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 42,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 42,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 42,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 43,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 43,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 43,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 43,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 43,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 44,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 44,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 44,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 44,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 44,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 45,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 45,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 45,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 45,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 45,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "statement",
+   "flagged": false,
+   "issues": {}
+  },
+  {
+   "file": "statement-04.pdf",
+   "look": "digital",
+   "kind": "statement",
+   "seconds": 5.48,
+   "usd": 0.0011859,
+   "fields": [
+    {
+     "field": "bank",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "account",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "currency",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "start",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "end",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "opening",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "closing",
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 0,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 1,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 2,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 3,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 4,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 5,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 6,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 7,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 8,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 9,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 10,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 11,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 12,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.date",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.description",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.amount",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.balance",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    },
+    {
+     "field": "lines.category",
+     "row": 13,
+     "ok": true,
+     "flagged": false
+    }
+   ],
+   "got_kind": "statement",
+   "flagged": false,
+   "issues": {}
+  }
+ ]
+}

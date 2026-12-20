@@ -1,0 +1,66 @@
+services:
+  db:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run bash deploy/setup.sh first}
+      POSTGRES_DB: office
+    volumes:
+      - db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d office"]
+      interval: 5s
+      retries: 20
+    logging: &logs
+      options: {max-size: 10m, max-file: "3"}
+
+  # Creates or updates the tables on every start, then stops
+  tables:
+    image: postgres:18-alpine
+    restart: "no"
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      PGHOST: db
+      PGUSER: postgres
+      PGDATABASE: office
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      OFFICE_PASSWORD: ${OFFICE_PASSWORD}
+    volumes:
+      - ./db:/db:ro
+    command: ["sh", "/db/tables.sh"]
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      tables: {condition: service_completed_successfully}
+    env_file: .env
+    environment:
+      PUBLIC_URL: https://${DOMAIN}
+      DATABASE_URL: postgresql://office:${OFFICE_PASSWORD}@db/office
+      GOOGLE_KEY_FILE: /run/keys/google.json
+      POSTGRES_PASSWORD: ""  # the app works with a limited login
+    volumes:
+      - ./secrets:/run/keys:ro
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: *logs
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      DOMAIN: ${DOMAIN}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+    logging: *logs
+
+volumes:
+  db:
+  caddy:

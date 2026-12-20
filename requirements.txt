@@ -1,0 +1,10 @@
+anthropic==2.23.0
+cryptography==51.0.1
+httpx2==2.18.1
+openpyxl==3.1.5
+pillow==13.0.0
+psycopg[binary,pool]==3.3.10
+pypdfium2==5.15.2
+python-multipart==0.0.37
+starlette==1.11.2
+uvicorn==0.58.0

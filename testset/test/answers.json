@@ -1,0 +1,2836 @@
+{
+ "invoice-01.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Redfern Tile & Stone",
+  "tax_id": "00-2219084",
+  "number": "51875",
+  "date": "2026-10-10",
+  "due_date": "2026-10-24",
+  "po_number": "CW-901",
+  "category": "Materials",
+  "currency": "USD",
+  "subtotal": "823.75",
+  "discount": "",
+  "shipping": "",
+  "tax": "",
+  "total": "823.75",
+  "lines": [
+   {
+    "description": "Marble threshold 36 in",
+    "quantity": "25",
+    "unit_price": "27.85",
+    "amount": "696.25"
+   },
+   {
+    "description": "Tile spacers, bag",
+    "quantity": "25",
+    "unit_price": "5.10",
+    "amount": "127.50"
+   }
+  ]
+ },
+ "invoice-02.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Northgate Plumbing Co",
+  "tax_id": "00-6614530",
+  "number": "2026-357",
+  "date": "2026-07-02",
+  "due_date": "2026-07-16",
+  "po_number": "CW-608",
+  "category": "Subcontractors",
+  "currency": "USD",
+  "subtotal": "5115.00",
+  "discount": "255.75",
+  "shipping": "",
+  "tax": "321.93",
+  "total": "5181.18",
+  "lines": [
+   {
+    "description": "Drain camera inspection",
+    "quantity": "2",
+    "unit_price": "225.00",
+    "amount": "450.00"
+   },
+   {
+    "description": "Bathroom rough-in, labor per hour",
+    "quantity": "2",
+    "unit_price": "85.00",
+    "amount": "170.00"
+   },
+   {
+    "description": "Drain camera inspection",
+    "quantity": "3",
+    "unit_price": "225.00",
+    "amount": "675.00"
+   },
+   {
+    "description": "Bathroom rough-in, labor per hour",
+    "quantity": "6",
+    "unit_price": "85.00",
+    "amount": "510.00"
+   },
+   {
+    "description": "Drain camera inspection",
+    "quantity": "2",
+    "unit_price": "225.00",
+    "amount": "450.00"
+   },
+   {
+    "description": "Bathroom rough-in, labor per hour",
+    "quantity": "25",
+    "unit_price": "85.00",
+    "amount": "2125.00"
+   },
+   {
+    "description": "Drain camera inspection",
+    "quantity": "1",
+    "unit_price": "225.00",
+    "amount": "225.00"
+   },
+   {
+    "description": "Bathroom rough-in, labor per hour",
+    "quantity": "6",
+    "unit_price": "85.00",
+    "amount": "510.00"
+   }
+  ]
+ },
+ "invoice-03.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Bluebird Van Rental",
+  "tax_id": "00-9087716",
+  "number": "BL941533",
+  "date": "2026-03-29",
+  "due_date": "2026-04-28",
+  "po_number": "CW-250",
+  "category": "Vehicle and fuel",
+  "currency": "USD",
+  "subtotal": "242.75",
+  "discount": "",
+  "shipping": "",
+  "tax": "",
+  "total": "242.75",
+  "lines": [
+   {
+    "description": "Damage waiver, day",
+    "quantity": "12",
+    "unit_price": "19.50",
+    "amount": "234.00"
+   },
+   {
+    "description": "Mileage over limit, per mile",
+    "quantity": "25",
+    "unit_price": "0.35",
+    "amount": "8.75"
+   }
+  ]
+ },
+ "invoice-04.jpg": {
+  "look": "poor",
+  "kind": "invoice",
+  "supplier": "Penhallow Joinery Supplies Ltd",
+  "tax_id": "GB 000 9182 64",
+  "number": "INV-6257",
+  "date": "2026-06-20",
+  "due_date": "2026-07-20",
+  "po_number": "CW-212",
+  "category": "Materials",
+  "currency": "GBP",
+  "subtotal": "870.35",
+  "discount": "43.52",
+  "shipping": "",
+  "tax": "165.37",
+  "total": "992.20",
+  "lines": [
+   {
+    "description": "Brass cabinet knob",
+    "quantity": "25",
+    "unit_price": "7.80",
+    "amount": "195.00"
+   },
+   {
+    "description": "Oak veneer MDF 18 mm sheet",
+    "quantity": "8",
+    "unit_price": "74.90",
+    "amount": "599.20"
+   },
+   {
+    "description": "Drawer runner 500 mm, pair",
+    "quantity": "4",
+    "unit_price": "14.20",
+    "amount": "56.80"
+   },
+   {
+    "description": "Soft-close hinge, pair",
+    "quantity": "3",
+    "unit_price": "6.45",
+    "amount": "19.35"
+   }
+  ]
+ },
+ "invoice-05.jpg": {
+  "look": "photo",
+  "kind": "invoice",
+  "supplier": "Fenwick & Sloe Insurance Brokers",
+  "tax_id": "GB 000 3307 91",
+  "number": "2026-312",
+  "date": "2026-12-04",
+  "due_date": "2027-01-03",
+  "po_number": "CW-837",
+  "category": "Insurance",
+  "currency": "GBP",
+  "subtotal": "1155.00",
+  "discount": "",
+  "shipping": "",
+  "tax": "231.00",
+  "total": "1386.00",
+  "lines": [
+   {
+    "description": "Tools in transit cover, quarter",
+    "quantity": "12",
+    "unit_price": "96.25",
+    "amount": "1155.00"
+   }
+  ]
+ },
+ "invoice-06.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Brunnthal Holzhandel GmbH & Co. KG",
+  "tax_id": "DE000773201",
+  "number": "2026-483",
+  "date": "2026-07-16",
+  "due_date": "2026-08-06",
+  "po_number": "",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "800.10",
+  "discount": "",
+  "shipping": "",
+  "tax": "152.02",
+  "total": "952.12",
+  "lines": [
+   {
+    "description": "Leinöl 5 l",
+    "quantity": "6",
+    "unit_price": "39.75",
+    "amount": "238.50"
+   },
+   {
+    "description": "Eichenbohle 40 mm, lfm",
+    "quantity": "12",
+    "unit_price": "46.80",
+    "amount": "561.60"
+   }
+  ]
+ },
+ "invoice-07.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Atelier Verrier Montclair SARL",
+  "tax_id": "FR00 000 552 118",
+  "number": "14542",
+  "date": "2026-10-03",
+  "due_date": "2026-10-17",
+  "po_number": "",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "276.00",
+  "discount": "",
+  "shipping": "24.90",
+  "tax": "60.18",
+  "total": "361.08",
+  "lines": [
+   {
+    "description": "Miroir sur mesure 60x90",
+    "quantity": "2",
+    "unit_price": "138.00",
+    "amount": "276.00"
+   }
+  ]
+ },
+ "invoice-08.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Larchmont Office Depot & Paper",
+  "tax_id": "00-4438175",
+  "number": "INV-1393",
+  "date": "2026-11-05",
+  "due_date": "2026-11-19",
+  "po_number": "",
+  "category": "Office supplies",
+  "currency": "USD",
+  "subtotal": "2081.25",
+  "discount": "",
+  "shipping": "",
+  "tax": "137.88",
+  "total": "2219.13",
+  "lines": [
+   {
+    "description": "Toner cartridge black",
+    "quantity": "25",
+    "unit_price": "83.25",
+    "amount": "2081.25"
+   }
+  ]
+ },
+ "invoice-09.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Brightwire Internet",
+  "tax_id": "00-3302968",
+  "number": "BR514295",
+  "date": "2026-07-03",
+  "due_date": "2026-07-17",
+  "po_number": "CW-745",
+  "category": "Utilities and phone",
+  "currency": "USD",
+  "subtotal": "113.99",
+  "discount": "",
+  "shipping": "",
+  "tax": "",
+  "total": "113.99",
+  "lines": [
+   {
+    "description": "Static IP address",
+    "quantity": "2",
+    "unit_price": "12.00",
+    "amount": "24.00"
+   },
+   {
+    "description": "Business internet 500 Mbps, month",
+    "quantity": "1",
+    "unit_price": "89.99",
+    "amount": "89.99"
+   }
+  ]
+ },
+ "invoice-10.jpg": {
+  "look": "poor",
+  "kind": "invoice",
+  "supplier": "Redfern Tile & Stone",
+  "tax_id": "00-2219084",
+  "number": "2026-648",
+  "date": "2026-07-08",
+  "due_date": "2026-07-18",
+  "po_number": "CW-471",
+  "category": "Materials",
+  "currency": "USD",
+  "subtotal": "116.40",
+  "discount": "",
+  "shipping": "24.90",
+  "tax": "9.36",
+  "total": "150.66",
+  "lines": [
+   {
+    "description": "Porcelain tile 12x24, box",
+    "quantity": "2",
+    "unit_price": "58.20",
+    "amount": "116.40"
+   }
+  ]
+ },
+ "invoice-11.jpg": {
+  "look": "photo",
+  "kind": "invoice",
+  "supplier": "Northgate Plumbing Co",
+  "tax_id": "00-6614530",
+  "number": "2026-748",
+  "date": "2026-10-22",
+  "due_date": "2026-11-05",
+  "po_number": "",
+  "category": "Subcontractors",
+  "currency": "USD",
+  "subtotal": "1120.00",
+  "discount": "56.00",
+  "shipping": "",
+  "tax": "",
+  "total": "1064.00",
+  "lines": [
+   {
+    "description": "Replace shut-off valve",
+    "quantity": "2",
+    "unit_price": "140.00",
+    "amount": "280.00"
+   },
+   {
+    "description": "Replace shut-off valve",
+    "quantity": "2",
+    "unit_price": "140.00",
+    "amount": "280.00"
+   },
+   {
+    "description": "Replace shut-off valve",
+    "quantity": "2",
+    "unit_price": "140.00",
+    "amount": "280.00"
+   },
+   {
+    "description": "Replace shut-off valve",
+    "quantity": "2",
+    "unit_price": "140.00",
+    "amount": "280.00"
+   }
+  ]
+ },
+ "invoice-12.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Bluebird Van Rental",
+  "tax_id": "00-9087716",
+  "number": "2026-429",
+  "date": "2026-09-24",
+  "due_date": "2026-10-15",
+  "po_number": "CW-894",
+  "category": "Vehicle and fuel",
+  "currency": "USD",
+  "subtotal": "427.20",
+  "discount": "",
+  "shipping": "",
+  "tax": "",
+  "total": "427.20",
+  "lines": [
+   {
+    "description": "Mileage over limit, per mile",
+    "quantity": "12",
+    "unit_price": "0.35",
+    "amount": "4.20"
+   },
+   {
+    "description": "Damage waiver, day",
+    "quantity": "8",
+    "unit_price": "19.50",
+    "amount": "156.00"
+   },
+   {
+    "description": "Cargo van rental, day",
+    "quantity": "3",
+    "unit_price": "89.00",
+    "amount": "267.00"
+   }
+  ]
+ },
+ "invoice-13.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Penhallow Joinery Supplies Ltd",
+  "tax_id": "GB 000 9182 64",
+  "number": "78809",
+  "date": "2026-10-13",
+  "due_date": "2026-11-12",
+  "po_number": "",
+  "category": "Materials",
+  "currency": "GBP",
+  "subtotal": "155.10",
+  "discount": "",
+  "shipping": "",
+  "tax": "31.02",
+  "total": "186.12",
+  "lines": [
+   {
+    "description": "Oak veneer MDF 18 mm sheet",
+    "quantity": "1",
+    "unit_price": "74.90",
+    "amount": "74.90"
+   },
+   {
+    "description": "Drawer runner 500 mm, pair",
+    "quantity": "4",
+    "unit_price": "14.20",
+    "amount": "56.80"
+   },
+   {
+    "description": "Brass cabinet knob",
+    "quantity": "3",
+    "unit_price": "7.80",
+    "amount": "23.40"
+   }
+  ]
+ },
+ "invoice-14.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Fenwick & Sloe Insurance Brokers",
+  "tax_id": "GB 000 3307 91",
+  "number": "52112",
+  "date": "2026-09-04",
+  "due_date": "2026-09-18",
+  "po_number": "",
+  "category": "Insurance",
+  "currency": "GBP",
+  "subtotal": "-577.50",
+  "discount": "",
+  "shipping": "",
+  "tax": "-115.50",
+  "total": "-693.00",
+  "lines": [
+   {
+    "description": "Tools in transit cover, quarter",
+    "quantity": "6",
+    "unit_price": "96.25",
+    "amount": "-577.50"
+   }
+  ]
+ },
+ "invoice-15.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Brunnthal Holzhandel GmbH & Co. KG",
+  "tax_id": "DE000773201",
+  "number": "69119",
+  "date": "2026-06-04",
+  "due_date": "2026-07-04",
+  "po_number": "",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "318.00",
+  "discount": "",
+  "shipping": "",
+  "tax": "60.42",
+  "total": "378.42",
+  "lines": [
+   {
+    "description": "Leinöl 5 l",
+    "quantity": "8",
+    "unit_price": "39.75",
+    "amount": "318.00"
+   }
+  ]
+ },
+ "invoice-16.jpg": {
+  "look": "poor",
+  "kind": "invoice",
+  "supplier": "Atelier Verrier Montclair SARL",
+  "tax_id": "FR00 000 552 118",
+  "number": "INV-7332",
+  "date": "2026-10-02",
+  "due_date": "2026-10-12",
+  "po_number": "",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "4045.80",
+  "discount": "",
+  "shipping": "",
+  "tax": "809.16",
+  "total": "4854.96",
+  "lines": [
+   {
+    "description": "Miroir sur mesure 60x90",
+    "quantity": "25",
+    "unit_price": "138.00",
+    "amount": "3450.00"
+   },
+   {
+    "description": "Joint silicone transparent",
+    "quantity": "3",
+    "unit_price": "9.60",
+    "amount": "28.80"
+   },
+   {
+    "description": "Verre trempé 8 mm, m²",
+    "quantity": "6",
+    "unit_price": "94.50",
+    "amount": "567.00"
+   }
+  ]
+ },
+ "invoice-17.jpg": {
+  "look": "photo",
+  "kind": "invoice",
+  "supplier": "Larchmont Office Depot & Paper",
+  "tax_id": "00-4438175",
+  "number": "INV-3596",
+  "date": "2026-02-20",
+  "due_date": "2026-03-22",
+  "po_number": "",
+  "category": "Office supplies",
+  "currency": "USD",
+  "subtotal": "2081.25",
+  "discount": "",
+  "shipping": "",
+  "tax": "124.88",
+  "total": "2206.13",
+  "lines": [
+   {
+    "description": "Toner cartridge black",
+    "quantity": "25",
+    "unit_price": "83.25",
+    "amount": "2081.25"
+   }
+  ]
+ },
+ "invoice-18.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Brightwire Internet",
+  "tax_id": "00-3302968",
+  "number": "35232",
+  "date": "2026-02-18",
+  "due_date": "2026-03-20",
+  "po_number": "CW-744",
+  "category": "Utilities and phone",
+  "currency": "USD",
+  "subtotal": "2095.80",
+  "discount": "",
+  "shipping": "",
+  "tax": "125.75",
+  "total": "2221.55",
+  "lines": [
+   {
+    "description": "Business internet 500 Mbps, month",
+    "quantity": "2",
+    "unit_price": "89.99",
+    "amount": "179.98"
+   },
+   {
+    "description": "Phone line",
+    "quantity": "6",
+    "unit_price": "18.50",
+    "amount": "111.00"
+   },
+   {
+    "description": "Business internet 500 Mbps, month",
+    "quantity": "2",
+    "unit_price": "89.99",
+    "amount": "179.98"
+   },
+   {
+    "description": "Phone line",
+    "quantity": "2",
+    "unit_price": "18.50",
+    "amount": "37.00"
+   },
+   {
+    "description": "Business internet 500 Mbps, month",
+    "quantity": "4",
+    "unit_price": "89.99",
+    "amount": "359.96"
+   },
+   {
+    "description": "Phone line",
+    "quantity": "2",
+    "unit_price": "18.50",
+    "amount": "37.00"
+   },
+   {
+    "description": "Business internet 500 Mbps, month",
+    "quantity": "12",
+    "unit_price": "89.99",
+    "amount": "1079.88"
+   },
+   {
+    "description": "Phone line",
+    "quantity": "6",
+    "unit_price": "18.50",
+    "amount": "111.00"
+   }
+  ]
+ },
+ "invoice-19.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Redfern Tile & Stone",
+  "tax_id": "00-2219084",
+  "number": "INV-2631",
+  "date": "2026-08-12",
+  "due_date": "2026-09-11",
+  "po_number": "CW-325",
+  "category": "Materials",
+  "currency": "USD",
+  "subtotal": "61.20",
+  "discount": "",
+  "shipping": "24.90",
+  "tax": "",
+  "total": "86.10",
+  "lines": [
+   {
+    "description": "Tile spacers, bag",
+    "quantity": "12",
+    "unit_price": "5.10",
+    "amount": "61.20"
+   }
+  ]
+ },
+ "invoice-20.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Northgate Plumbing Co",
+  "tax_id": "00-6614530",
+  "number": "2026-150",
+  "date": "2026-04-29",
+  "due_date": "2026-05-29",
+  "po_number": "",
+  "category": "Subcontractors",
+  "currency": "USD",
+  "subtotal": "1180.00",
+  "discount": "",
+  "shipping": "",
+  "tax": "70.80",
+  "total": "1250.80",
+  "lines": [
+   {
+    "description": "Bathroom rough-in, labor per hour",
+    "quantity": "4",
+    "unit_price": "85.00",
+    "amount": "340.00"
+   },
+   {
+    "description": "Replace shut-off valve",
+    "quantity": "6",
+    "unit_price": "140.00",
+    "amount": "840.00"
+   }
+  ]
+ },
+ "invoice-21.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Bluebird Van Rental",
+  "tax_id": "00-9087716",
+  "number": "2026-309",
+  "date": "2026-03-16",
+  "due_date": "2026-03-30",
+  "po_number": "CW-636",
+  "category": "Vehicle and fuel",
+  "currency": "USD",
+  "subtotal": "553.85",
+  "discount": "",
+  "shipping": "",
+  "tax": "",
+  "total": "553.85",
+  "lines": [
+   {
+    "description": "Mileage over limit, per mile",
+    "quantity": "1",
+    "unit_price": "0.35",
+    "amount": "0.35"
+   },
+   {
+    "description": "Damage waiver, day",
+    "quantity": "1",
+    "unit_price": "19.50",
+    "amount": "19.50"
+   },
+   {
+    "description": "Cargo van rental, day",
+    "quantity": "6",
+    "unit_price": "89.00",
+    "amount": "534.00"
+   }
+  ]
+ },
+ "invoice-22.jpg": {
+  "look": "poor",
+  "kind": "invoice",
+  "supplier": "Penhallow Joinery Supplies Ltd",
+  "tax_id": "GB 000 9182 64",
+  "number": "2026-916",
+  "date": "2026-05-07",
+  "due_date": "2026-06-06",
+  "po_number": "CW-547",
+  "category": "Materials",
+  "currency": "GBP",
+  "subtotal": "898.80",
+  "discount": "44.94",
+  "shipping": "24.90",
+  "tax": "175.75",
+  "total": "1054.51",
+  "lines": [
+   {
+    "description": "Oak veneer MDF 18 mm sheet",
+    "quantity": "12",
+    "unit_price": "74.90",
+    "amount": "898.80"
+   }
+  ]
+ },
+ "invoice-23.jpg": {
+  "look": "photo",
+  "kind": "invoice",
+  "supplier": "Fenwick & Sloe Insurance Brokers",
+  "tax_id": "GB 000 3307 91",
+  "number": "53580",
+  "date": "2026-06-19",
+  "due_date": "2026-07-19",
+  "po_number": "",
+  "category": "Insurance",
+  "currency": "GBP",
+  "subtotal": "937.50",
+  "discount": "46.88",
+  "shipping": "",
+  "tax": "178.12",
+  "total": "1068.74",
+  "lines": [
+   {
+    "description": "Public liability cover, quarter",
+    "quantity": "3",
+    "unit_price": "312.50",
+    "amount": "937.50"
+   }
+  ]
+ },
+ "invoice-24.pdf": {
+  "look": "scan",
+  "kind": "invoice",
+  "supplier": "Brunnthal Holzhandel GmbH & Co. KG",
+  "tax_id": "DE000773201",
+  "number": "73907",
+  "date": "2026-03-14",
+  "due_date": "2026-04-13",
+  "po_number": "CW-451",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "77.40",
+  "discount": "",
+  "shipping": "12.50",
+  "tax": "17.08",
+  "total": "106.98",
+  "lines": [
+   {
+    "description": "Holzdübel 8x40, 200 Stück",
+    "quantity": "6",
+    "unit_price": "12.90",
+    "amount": "77.40"
+   }
+  ]
+ },
+ "invoice-25.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Atelier Verrier Montclair SARL",
+  "tax_id": "FR00 000 552 118",
+  "number": "84725",
+  "date": "2026-04-10",
+  "due_date": "2026-04-24",
+  "po_number": "CW-795",
+  "category": "Materials",
+  "currency": "EUR",
+  "subtotal": "1380.00",
+  "discount": "",
+  "shipping": "",
+  "tax": "276.00",
+  "total": "1656.00",
+  "lines": [
+   {
+    "description": "Verre trempé 8 mm, m²",
+    "quantity": "8",
+    "unit_price": "94.50",
+    "amount": "756.00"
+   },
+   {
+    "description": "Pose sur site, heure",
+    "quantity": "12",
+    "unit_price": "52.00",
+    "amount": "624.00"
+   }
+  ]
+ },
+ "invoice-26.pdf": {
+  "look": "digital",
+  "kind": "invoice",
+  "supplier": "Larchmont Office Depot & Paper",
+  "tax_id": "00-4438175",
+  "number": "47631",
+  "date": "2026-11-28",
+  "due_date": "2026-12-12",
+  "po_number": "",
+  "category": "Office supplies",
+  "currency": "USD",
+  "subtotal": "562.80",
+  "discount": "28.14",
+  "shipping": "",
+  "tax": "32.08",
+  "total": "566.74",
+  "lines": [
+   {
+    "description": "Copy paper, case of 10",
+    "quantity": "12",
+    "unit_price": "46.90",
+    "amount": "562.80"
+   }
+  ]
+ },
+ "receipt-01.jpg": {
+  "look": "photo",
+  "kind": "receipt",
+  "supplier": "Tackett Tool & Rental",
+  "number": "81421",
+  "date": "2026-06-08",
+  "payment": "cash",
+  "category": "Tools and equipment",
+  "currency": "USD",
+  "subtotal": "32.97",
+  "discount": "",
+  "tax": "1.98",
+  "tip": "",
+  "total": "34.95",
+  "lines": [
+   {
+    "description": "Drill bit set 21 pc",
+    "quantity": "1",
+    "amount": "32.97"
+   }
+  ]
+ },
+ "receipt-02.pdf": {
+  "look": "scan",
+  "kind": "receipt",
+  "supplier": "Pike Road Gas & Go",
+  "number": "35627",
+  "date": "2026-08-19",
+  "payment": "1813",
+  "category": "Vehicle and fuel",
+  "currency": "USD",
+  "subtotal": "88.65",
+  "discount": "",
+  "tax": "5.32",
+  "tip": "",
+  "total": "93.97",
+  "lines": [
+   {
+    "description": "Coffee large",
+    "quantity": "1",
+    "amount": "2.79"
+   },
+   {
+    "description": "Car wash basic",
+    "quantity": "3",
+    "amount": "27.00"
+   },
+   {
+    "description": "Diesel 14.902 gal",
+    "quantity": "14.902",
+    "amount": "58.86"
+   }
+  ]
+ },
+ "receipt-03.jpg": {
+  "look": "poor",
+  "kind": "receipt",
+  "supplier": "Marlow's Corner Diner",
+  "number": "89596",
+  "date": "2026-09-30",
+  "payment": "cash",
+  "category": "Meals",
+  "currency": "USD",
+  "subtotal": "79.40",
+  "discount": "",
+  "tax": "4.76",
+  "tip": "14.29",
+  "total": "98.45",
+  "lines": [
+   {
+    "description": "Apple pie",
+    "quantity": "2",
+    "amount": "12.50"
+   },
+   {
+    "description": "Lemonade",
+    "quantity": "2",
+    "amount": "7.90"
+   },
+   {
+    "description": "Turkey club",
+    "quantity": "2",
+    "amount": "27.50"
+   },
+   {
+    "description": "Grilled cheese",
+    "quantity": "3",
+    "amount": "31.50"
+   }
+  ]
+ },
+ "receipt-04.pdf": {
+  "look": "digital",
+  "kind": "receipt",
+  "supplier": "Saltmarsh Building Supplies",
+  "number": "86432",
+  "date": "2026-06-15",
+  "payment": "cash",
+  "category": "Materials",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "tax": "10.77",
+  "tip": "",
+  "total": "64.60",
+  "lines": [
+   {
+    "description": "Filler 5 kg",
+    "quantity": "3",
+    "amount": "40.20"
+   },
+   {
+    "description": "Drywall screws box 1000",
+    "quantity": "1",
+    "amount": "11.95"
+   },
+   {
+    "description": "Decorators caulk white",
+    "quantity": "1",
+    "amount": "2.85"
+   },
+   {
+    "description": "Plasterboard 12.5 mm",
+    "quantity": "1",
+    "amount": "9.60"
+   }
+  ]
+ },
+ "receipt-05.pdf": {
+  "look": "scan",
+  "kind": "receipt",
+  "supplier": "Bäckerei Osterfeld",
+  "number": "",
+  "date": "2026-10-19",
+  "payment": "1270",
+  "category": "Meals",
+  "currency": "EUR",
+  "subtotal": "",
+  "discount": "",
+  "tax": "1.14",
+  "tip": "",
+  "total": "17.50",
+  "lines": [
+   {
+    "description": "Filterkaffee groß",
+    "quantity": "1",
+    "amount": "2.90"
+   },
+   {
+    "description": "Apfelkuchen",
+    "quantity": "3",
+    "amount": "11.40"
+   },
+   {
+    "description": "Käsebrötchen",
+    "quantity": "1",
+    "amount": "3.20"
+   }
+  ]
+ },
+ "receipt-06.jpg": {
+  "look": "photo",
+  "kind": "receipt",
+  "supplier": "Papeterie du Vieux Pont",
+  "number": "",
+  "date": "2026-10-23",
+  "payment": "cash",
+  "category": "Office supplies",
+  "currency": "EUR",
+  "subtotal": "",
+  "discount": "",
+  "tax": "4.82",
+  "tip": "",
+  "total": "28.90",
+  "lines": [
+   {
+    "description": "Cahier A4 lot de 5",
+    "quantity": "1",
+    "amount": "12.50"
+   },
+   {
+    "description": "Classeur à levier",
+    "quantity": "2",
+    "amount": "9.50"
+   },
+   {
+    "description": "Stylos bleus x10",
+    "quantity": "1",
+    "amount": "6.90"
+   }
+  ]
+ },
+ "receipt-07.pdf": {
+  "look": "digital",
+  "kind": "receipt",
+  "supplier": "Quarry Hill Parking",
+  "number": "76268",
+  "date": "2026-07-13",
+  "payment": "cash",
+  "category": "Travel",
+  "currency": "USD",
+  "subtotal": "",
+  "discount": "",
+  "tax": "",
+  "tip": "",
+  "total": "24.00",
+  "lines": [
+   {
+    "description": "Parking 0-12 h",
+    "quantity": "1",
+    "amount": "24.00"
+   }
+  ]
+ },
+ "receipt-08.jpg": {
+  "look": "poor",
+  "kind": "receipt",
+  "supplier": "Ferrybridge Rail Tickets",
+  "number": "37370",
+  "date": "2026-08-08",
+  "payment": "cash",
+  "category": "Travel",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "tax": "11.63",
+  "tip": "",
+  "total": "69.80",
+  "lines": [
+   {
+    "description": "Seat reservation",
+    "quantity": "3",
+    "amount": "15.00"
+   },
+   {
+    "description": "Day return Castleford Bay - Wexcombe",
+    "quantity": "2",
+    "amount": "54.80"
+   }
+  ]
+ },
+ "receipt-09.jpg": {
+  "look": "photo",
+  "kind": "receipt",
+  "supplier": "Tackett Tool & Rental",
+  "number": "46910",
+  "date": "2026-07-04",
+  "payment": "cash",
+  "category": "Tools and equipment",
+  "currency": "USD",
+  "subtotal": "299.88",
+  "discount": "",
+  "tax": "17.99",
+  "tip": "",
+  "total": "317.87",
+  "lines": [
+   {
+    "description": "Level 24 in",
+    "quantity": "2",
+    "amount": "38.98"
+   },
+   {
+    "description": "Work gloves L",
+    "quantity": "1",
+    "amount": "12.99"
+   },
+   {
+    "description": "Drill bit set 21 pc",
+    "quantity": "3",
+    "amount": "98.91"
+   },
+   {
+    "description": "Cordless drill kit",
+    "quantity": "1",
+    "amount": "149.00"
+   }
+  ]
+ },
+ "receipt-10.pdf": {
+  "look": "scan",
+  "kind": "receipt",
+  "supplier": "Pike Road Gas & Go",
+  "number": "",
+  "date": "2026-08-20",
+  "payment": "cash",
+  "category": "Vehicle and fuel",
+  "currency": "USD",
+  "subtotal": "2.79",
+  "discount": "",
+  "tax": "0.17",
+  "tip": "",
+  "total": "2.96",
+  "lines": [
+   {
+    "description": "Coffee large",
+    "quantity": "1",
+    "amount": "2.79"
+   }
+  ]
+ },
+ "receipt-11.jpg": {
+  "look": "poor",
+  "kind": "receipt",
+  "supplier": "Marlow's Corner Diner",
+  "number": "92068",
+  "date": "2026-09-09",
+  "payment": "cash",
+  "category": "Meals",
+  "currency": "USD",
+  "subtotal": "33.50",
+  "discount": "",
+  "tax": "2.01",
+  "tip": "6.03",
+  "total": "41.54",
+  "lines": [
+   {
+    "description": "Apple pie",
+    "quantity": "2",
+    "amount": "12.50"
+   },
+   {
+    "description": "Grilled cheese",
+    "quantity": "2",
+    "amount": "21.00"
+   }
+  ]
+ },
+ "receipt-12.pdf": {
+  "look": "digital",
+  "kind": "receipt",
+  "supplier": "Saltmarsh Building Supplies",
+  "number": "51553",
+  "date": "2026-06-14",
+  "payment": "cash",
+  "category": "Materials",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "tax": "10.76",
+  "tip": "",
+  "total": "64.55",
+  "lines": [
+   {
+    "description": "Plasterboard 12.5 mm",
+    "quantity": "1",
+    "amount": "9.60"
+   },
+   {
+    "description": "Filler 5 kg",
+    "quantity": "1",
+    "amount": "13.40"
+   },
+   {
+    "description": "Drywall screws box 1000",
+    "quantity": "3",
+    "amount": "35.85"
+   },
+   {
+    "description": "Decorators caulk white",
+    "quantity": "2",
+    "amount": "5.70"
+   }
+  ]
+ },
+ "receipt-13.pdf": {
+  "look": "scan",
+  "kind": "receipt",
+  "supplier": "Bäckerei Osterfeld",
+  "number": "44021",
+  "date": "2026-10-17",
+  "payment": "5290",
+  "category": "Meals",
+  "currency": "EUR",
+  "subtotal": "",
+  "discount": "",
+  "tax": "0.88",
+  "tip": "",
+  "total": "13.40",
+  "lines": [
+   {
+    "description": "Käsebrötchen",
+    "quantity": "3",
+    "amount": "9.60"
+   },
+   {
+    "description": "Apfelkuchen",
+    "quantity": "1",
+    "amount": "3.80"
+   }
+  ]
+ },
+ "receipt-14.jpg": {
+  "look": "photo",
+  "kind": "receipt",
+  "supplier": "Papeterie du Vieux Pont",
+  "number": "52599",
+  "date": "2026-09-21",
+  "payment": "0533",
+  "category": "Office supplies",
+  "currency": "EUR",
+  "subtotal": "",
+  "discount": "",
+  "tax": "5.53",
+  "tip": "",
+  "total": "33.20",
+  "lines": [
+   {
+    "description": "Cahier A4 lot de 5",
+    "quantity": "1",
+    "amount": "12.50"
+   },
+   {
+    "description": "Stylos bleus x10",
+    "quantity": "3",
+    "amount": "20.70"
+   }
+  ]
+ },
+ "receipt-15.pdf": {
+  "look": "digital",
+  "kind": "receipt",
+  "supplier": "Quarry Hill Parking",
+  "number": "",
+  "date": "2026-08-29",
+  "payment": "cash",
+  "category": "Travel",
+  "currency": "USD",
+  "subtotal": "",
+  "discount": "",
+  "tax": "",
+  "tip": "",
+  "total": "72.00",
+  "lines": [
+   {
+    "description": "Parking 0-12 h",
+    "quantity": "3",
+    "amount": "72.00"
+   }
+  ]
+ },
+ "receipt-16.jpg": {
+  "look": "poor",
+  "kind": "receipt",
+  "supplier": "Ferrybridge Rail Tickets",
+  "number": "",
+  "date": "2026-08-31",
+  "payment": "5271",
+  "category": "Travel",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "tax": "5.40",
+  "tip": "",
+  "total": "32.40",
+  "lines": [
+   {
+    "description": "Seat reservation",
+    "quantity": "1",
+    "amount": "5.00"
+   },
+   {
+    "description": "Day return Castleford Bay - Wexcombe",
+    "quantity": "1",
+    "amount": "27.40"
+   }
+  ]
+ },
+ "cv-01.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Callum Drayworth",
+  "email": "callum.drayworth@mail.example",
+  "phone": "+1 555 016 5064",
+  "location": "Castleford Bay, UK",
+  "title": "Joiner",
+  "skills": "SketchUp, First aid, Estimating, Spray painting, Microsoft Excel, Revit, Purchasing",
+  "languages": "Italian (B1)",
+  "education": "Certificate in Bookkeeping, Wexcombe College, 2017",
+  "lines": [
+   {
+    "role": "Joiner",
+    "company": "Studio Norrland",
+    "start": "2022-06",
+    "end": "now"
+   },
+   {
+    "role": "Site helper",
+    "company": "Westlake Cabinet Shop",
+    "start": "2020-01",
+    "end": "2022-04"
+   },
+   {
+    "role": "Site helper",
+    "company": "Thornbury Fit-Out",
+    "start": "2018-06",
+    "end": "2019-12"
+   },
+   {
+    "role": "Site helper",
+    "company": "Tessera Design Office",
+    "start": "2016-05",
+    "end": "2018-05"
+   }
+  ]
+ },
+ "cv-02.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Marisol Quenby",
+  "email": "marisol.quenby@mail.example",
+  "phone": "(555) 016-5681",
+  "location": "Kellerton, NJ",
+  "title": "Estimator",
+  "skills": "Microsoft Excel, Blueprint reading, Site safety, First aid, Tile setting, QuickBooks, Scheduling",
+  "languages": "English (native), Italian (B1)",
+  "education": "Certificate in Bookkeeping, Wexcombe College, 2015",
+  "lines": [
+   {
+    "role": "Estimator",
+    "company": "Alder & Pine Kitchens",
+    "start": "2021-07",
+    "end": "now"
+   },
+   {
+    "role": "Assistant",
+    "company": "Ironwood Contracting",
+    "start": "2016-11",
+    "end": "2021-06"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Greyfriars Property Care",
+    "start": "2014-10",
+    "end": "2016-09"
+   }
+  ]
+ },
+ "cv-03.pdf": {
+  "look": "scan",
+  "kind": "cv",
+  "name": "Anselm Brückhofer",
+  "email": "anselm.bruckhofer@mail.example",
+  "phone": "(555) 017-4194",
+  "location": "Brunnthal, Germany",
+  "title": "Tischlermeister",
+  "skills": "Tile setting, Scheduling, Purchasing, Customer service, Microsoft Excel, Site safety, SketchUp, First aid, Cabinet making",
+  "languages": "Italian (B1)",
+  "education": "Certificate in Bookkeeping, Wexcombe College, 2009",
+  "lines": [
+   {
+    "role": "Tischlermeister",
+    "company": "Alder & Pine Kitchens",
+    "start": "2022-01",
+    "end": "now"
+   },
+   {
+    "role": "Assistant",
+    "company": "Studio Norrland",
+    "start": "2019-02",
+    "end": "2021-09"
+   },
+   {
+    "role": "Junior tischlermeister",
+    "company": "Thornbury Fit-Out",
+    "start": "2015-04",
+    "end": "2018-12"
+   },
+   {
+    "role": "Site helper",
+    "company": "Hartwell Homes",
+    "start": "2012-02",
+    "end": "2015-03"
+   }
+  ]
+ },
+ "cv-04.docx": {
+  "look": "docx",
+  "kind": "cv",
+  "name": "Dalia Remsworth",
+  "email": "dalia.remsworth@mail.example",
+  "phone": "555-018-3482",
+  "location": "Ashby Creek, PA",
+  "title": "Office manager",
+  "skills": "SketchUp, Spray painting, Forklift licence, Cabinet making, Revit, Tile setting, First aid, Site safety",
+  "languages": "French (basic)",
+  "education": "High school diploma, Ashby Creek High School, 2011",
+  "lines": [
+   {
+    "role": "Office manager",
+    "company": "Greyfriars Property Care",
+    "start": "2023-05",
+    "end": "now"
+   },
+   {
+    "role": "Junior office manager",
+    "company": "Hartwell Homes",
+    "start": "2018-03",
+    "end": "2023-01"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Westlake Cabinet Shop",
+    "start": "2014-02",
+    "end": "2017-11"
+   },
+   {
+    "role": "Site helper",
+    "company": "Tessera Design Office",
+    "start": "2011-11",
+    "end": "2013-12"
+   }
+  ]
+ },
+ "cv-05.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Théo Marchandel",
+  "email": "theo.marchandel@mail.example",
+  "phone": "(555) 011-4922",
+  "location": "Montclair-sur-Orge, France",
+  "title": "Designer d'intérieur",
+  "skills": "Estimating, Cabinet making, Purchasing, Microsoft Excel, Customer service",
+  "languages": "French (basic), English (native), Spanish (B2)",
+  "education": "BSc Construction Management, Kellerton State College, 1999",
+  "lines": [
+   {
+    "role": "Designer d'intérieur",
+    "company": "Thornbury Fit-Out",
+    "start": "2024-03",
+    "end": "now"
+   },
+   {
+    "role": "Assistant",
+    "company": "Westlake Cabinet Shop",
+    "start": "2019-06",
+    "end": "2024-01"
+   },
+   {
+    "role": "Junior designer d'intérieur",
+    "company": "Hartwell Homes",
+    "start": "2016-04",
+    "end": "2019-02"
+   },
+   {
+    "role": "Junior designer d'intérieur",
+    "company": "Studio Norrland",
+    "start": "2013-05",
+    "end": "2016-03"
+   }
+  ]
+ },
+ "cv-06.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Priscilla Yarnton",
+  "email": "priscilla.yarnton@mail.example",
+  "phone": "555-019-7796",
+  "location": "Kellerton, NJ",
+  "title": "Site supervisor",
+  "skills": "Forklift licence, Customer service, First aid, Estimating, Microsoft Excel, Cabinet making, SketchUp, Blueprint reading",
+  "languages": "Italian (B1), French (basic)",
+  "education": "Diploma in Carpentry, Dunmore Trade College, 2006",
+  "lines": [
+   {
+    "role": "Site supervisor",
+    "company": "Greyfriars Property Care",
+    "start": "2022-02",
+    "end": "now"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Studio Norrland",
+    "start": "2020-02",
+    "end": "2021-10"
+   }
+  ]
+ },
+ "cv-07.pdf": {
+  "look": "scan",
+  "kind": "cv",
+  "name": "Ivo Stanbrook",
+  "email": "ivo.stanbrook@mail.example",
+  "phone": "555-016-2778",
+  "location": "Castleford Bay, UK",
+  "title": "Apprentice painter",
+  "skills": "Spray painting, Purchasing, Estimating, Scheduling, Customer service, AutoCAD",
+  "languages": "Spanish (B2), French (basic), German (fluent)",
+  "education": "BA Interior Design, Port Ellery Institute, 1998",
+  "lines": [
+   {
+    "role": "Apprentice painter",
+    "company": "Alder & Pine Kitchens",
+    "start": "2023-03",
+    "end": "now"
+   },
+   {
+    "role": "Site helper",
+    "company": "Greyfriars Property Care",
+    "start": "2021-08",
+    "end": "2023-02"
+   },
+   {
+    "role": "Junior apprentice painter",
+    "company": "Thornbury Fit-Out",
+    "start": "2017-02",
+    "end": "2021-04"
+   }
+  ]
+ },
+ "cv-08.docx": {
+  "look": "docx",
+  "kind": "cv",
+  "name": "Renata Colvesi",
+  "email": "renata.colvesi@mail.example",
+  "phone": "(555) 016-9842",
+  "location": "Ashby Creek, PA",
+  "title": "Kitchen designer",
+  "skills": "AutoCAD, QuickBooks, Customer service, Spray painting, Microsoft Excel, Site safety, Purchasing",
+  "languages": "German (fluent), Spanish (B2), French (basic)",
+  "education": "BA Interior Design, Port Ellery Institute, 2006",
+  "lines": [
+   {
+    "role": "Kitchen designer",
+    "company": "Greyfriars Property Care",
+    "start": "2024-02",
+    "end": "now"
+   },
+   {
+    "role": "Assistant",
+    "company": "Tessera Design Office",
+    "start": "2020-08",
+    "end": "2023-12"
+   },
+   {
+    "role": "Junior kitchen designer",
+    "company": "Ironwood Contracting",
+    "start": "2019-07",
+    "end": "2020-07"
+   }
+  ]
+ },
+ "cv-09.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Hugh Pellafont",
+  "email": "hugh.pellafont@mail.example",
+  "phone": "(555) 012-4578",
+  "location": "Kellerton, NJ",
+  "title": "Purchasing assistant",
+  "skills": "Tile setting, Estimating, SketchUp, Scheduling, Revit, QuickBooks, Site safety, Forklift licence",
+  "languages": "Spanish (B2), German (fluent)",
+  "education": "Certificate in Bookkeeping, Wexcombe College, 2004",
+  "lines": [
+   {
+    "role": "Purchasing assistant",
+    "company": "Greyfriars Property Care",
+    "start": "2025-05",
+    "end": "now"
+   },
+   {
+    "role": "Junior purchasing assistant",
+    "company": "Hartwell Homes",
+    "start": "2022-04",
+    "end": "2025-04"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Westlake Cabinet Shop",
+    "start": "2018-01",
+    "end": "2022-01"
+   }
+  ]
+ },
+ "cv-10.pdf": {
+  "look": "digital",
+  "kind": "cv",
+  "name": "Odile Fairnham",
+  "email": "odile.fairnham@mail.example",
+  "phone": "(555) 017-8323",
+  "location": "Castleford Bay, UK",
+  "title": "CAD technician",
+  "skills": "QuickBooks, Customer service, Purchasing, SketchUp, Site safety, First aid",
+  "languages": "Spanish (B2)",
+  "education": "High school diploma, Ashby Creek High School, 2018",
+  "lines": [
+   {
+    "role": "CAD technician",
+    "company": "Thornbury Fit-Out",
+    "start": "2024-06",
+    "end": "now"
+   },
+   {
+    "role": "Site helper",
+    "company": "Westlake Cabinet Shop",
+    "start": "2020-08",
+    "end": "2024-05"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Greyfriars Property Care",
+    "start": "2018-10",
+    "end": "2020-06"
+   }
+  ]
+ },
+ "cv-11.pdf": {
+  "look": "scan",
+  "kind": "cv",
+  "name": "Wendell Abrook",
+  "email": "wendell.abrook@mail.example",
+  "phone": "555-019-3778",
+  "location": "Ashby Creek, PA",
+  "title": "Tile setter",
+  "skills": "Customer service, Revit, Estimating, AutoCAD, Scheduling, SketchUp",
+  "languages": "German (fluent), English (native)",
+  "education": "High school diploma, Ashby Creek High School, 2012",
+  "lines": [
+   {
+    "role": "Tile setter",
+    "company": "Ironwood Contracting",
+    "start": "2024-09",
+    "end": "now"
+   },
+   {
+    "role": "Sales assistant",
+    "company": "Hartwell Homes",
+    "start": "2021-12",
+    "end": "2024-08"
+   },
+   {
+    "role": "Site helper",
+    "company": "Tessera Design Office",
+    "start": "2019-07",
+    "end": "2021-11"
+   }
+  ]
+ },
+ "cv-12.docx": {
+  "look": "docx",
+  "kind": "cv",
+  "name": "Signe Halvard",
+  "email": "signe.halvard@mail.example",
+  "phone": "555-014-6047",
+  "location": "Kellerton, NJ",
+  "title": "Accountant",
+  "skills": "First aid, SketchUp, Site safety, Revit, Estimating, Cabinet making, Tile setting, Microsoft Excel",
+  "languages": "English (native), Italian (B1), French (basic)",
+  "education": "High school diploma, Ashby Creek High School, 2007",
+  "lines": [
+   {
+    "role": "Accountant",
+    "company": "Alder & Pine Kitchens",
+    "start": "2025-01",
+    "end": "now"
+   },
+   {
+    "role": "Assistant",
+    "company": "Studio Norrland",
+    "start": "2021-03",
+    "end": "2024-11"
+   }
+  ]
+ },
+ "statement-01.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "First Meridian Savings",
+  "account": "1704107759",
+  "currency": "USD",
+  "start": "2026-05-01",
+  "end": "2026-05-31",
+  "opening": "18712.19",
+  "closing": "12520.77",
+  "lines": [
+   {
+    "date": "2026-05-01",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-3426.90",
+    "balance": "15285.29",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-05-01",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-289.15",
+    "balance": "14996.14",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-05-04",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-571.27",
+    "balance": "14424.87",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-05-08",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-156.22",
+    "balance": "14268.65",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-05-16",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-393.94",
+    "balance": "13874.71",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-05-22",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-51.62",
+    "balance": "13823.09",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-05-23",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-305.24",
+    "balance": "13517.85",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-05-24",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-928.11",
+    "balance": "12589.74",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-05-27",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-68.97",
+    "balance": "12520.77",
+    "category": "Meals"
+   }
+  ]
+ },
+ "statement-02.pdf": {
+  "look": "scan",
+  "kind": "statement",
+  "bank": "Castleford & Bay Bank",
+  "account": "14078345",
+  "currency": "GBP",
+  "start": "2026-02-01",
+  "end": "2026-02-28",
+  "opening": "21310.96",
+  "closing": "15517.12",
+  "lines": [
+   {
+    "date": "2026-02-04",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-93.42",
+    "balance": "21217.54",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-02-06",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-1149.33",
+    "balance": "20068.21",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-02-07",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-1032.64",
+    "balance": "19035.57",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-02-07",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-943.47",
+    "balance": "18092.10",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-02-08",
+    "description": "CITY POWER AND WATER",
+    "amount": "-205.93",
+    "balance": "17886.17",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-02-08",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-823.10",
+    "balance": "17063.07",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-02-10",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-75.26",
+    "balance": "16987.81",
+    "category": "Software"
+   },
+   {
+    "date": "2026-02-11",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-56.13",
+    "balance": "16931.68",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-02-13",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-78.85",
+    "balance": "16852.83",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-02-16",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-33.18",
+    "balance": "16819.65",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-02-18",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-16.98",
+    "balance": "16802.67",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-02-20",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-348.10",
+    "balance": "16454.57",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-02-26",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-49.62",
+    "balance": "16404.95",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-02-26",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-887.83",
+    "balance": "15517.12",
+    "category": "Materials"
+   }
+  ]
+ },
+ "statement-03.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "Volksbank Altenrode-Brunnthal",
+  "account": "DE00 0000 7543 3667 9979 00",
+  "currency": "EUR",
+  "start": "2026-03-01",
+  "end": "2026-03-31",
+  "opening": "12357.29",
+  "closing": "4565.29",
+  "lines": [
+   {
+    "date": "2026-03-01",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-2558.05",
+    "balance": "",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-03-01",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-57.19",
+    "balance": "",
+    "category": "Software"
+   },
+   {
+    "date": "2026-03-01",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-735.57",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-03-04",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-1498.68",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-03-04",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-14.75",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-03-08",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-2748.22",
+    "balance": "",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-03-13",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "4182.83",
+    "balance": "",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-03-16",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-101.77",
+    "balance": "",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-03-17",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-76.99",
+    "balance": "",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-03-19",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-773.56",
+    "balance": "",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-03-21",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-52.78",
+    "balance": "",
+    "category": "Software"
+   },
+   {
+    "date": "2026-03-22",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-1359.51",
+    "balance": "",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-03-23",
+    "description": "WIRE FEE",
+    "amount": "-17.35",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-03-23",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-33.57",
+    "balance": "",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-03-24",
+    "description": "CITY POWER AND WATER",
+    "amount": "-224.54",
+    "balance": "",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-03-24",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-860.79",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-03-24",
+    "description": "WIRE FEE",
+    "amount": "-25.64",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-03-24",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-15.49",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-03-25",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-283.77",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-03-28",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-102.35",
+    "balance": "",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-03-29",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-323.94",
+    "balance": "",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-03-30",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-110.32",
+    "balance": "",
+    "category": "Utilities and phone"
+   }
+  ]
+ },
+ "statement-04.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "Cedar Trust Bank",
+  "account": "4603315537",
+  "currency": "USD",
+  "start": "2026-01-01",
+  "end": "2026-01-31",
+  "opening": "13826.58",
+  "closing": "11045.45",
+  "lines": [
+   {
+    "date": "2026-01-04",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-74.21",
+    "balance": "13752.37",
+    "category": "Software"
+   },
+   {
+    "date": "2026-01-05",
+    "description": "CUSTOMER PAYMENT ALDERSON KITCHEN JOB",
+    "amount": "4204.40",
+    "balance": "17956.77",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-01-08",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "16506.77",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-01-12",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-1363.87",
+    "balance": "15142.90",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-01-16",
+    "description": "WIRE FEE",
+    "amount": "-16.96",
+    "balance": "15125.94",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-01-17",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-182.77",
+    "balance": "14943.17",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-01-18",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "13493.17",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-01-26",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-2422.88",
+    "balance": "11070.29",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-01-28",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-24.84",
+    "balance": "11045.45",
+    "category": "Meals"
+   }
+  ]
+ },
+ "statement-05.pdf": {
+  "look": "scan",
+  "kind": "statement",
+  "bank": "First Meridian Savings",
+  "account": "2316015580",
+  "currency": "USD",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "opening": "16963.94",
+  "closing": "23119.81",
+  "lines": [
+   {
+    "date": "2026-08-05",
+    "description": "CUSTOMER PAYMENT ALDERSON KITCHEN JOB",
+    "amount": "5852.90",
+    "balance": "22816.84",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-08-07",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-490.24",
+    "balance": "22326.60",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-08-09",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-22.32",
+    "balance": "22304.28",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-08-12",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-84.11",
+    "balance": "22220.17",
+    "category": "Software"
+   },
+   {
+    "date": "2026-08-13",
+    "description": "CUSTOMER PAYMENT ALDERSON KITCHEN JOB",
+    "amount": "1754.87",
+    "balance": "23975.04",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-08-16",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-25.31",
+    "balance": "23949.73",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-08-16",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "22499.73",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-08-20",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-40.55",
+    "balance": "22459.18",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-08-21",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-25.29",
+    "balance": "22433.89",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-08-23",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "1584.70",
+    "balance": "24018.59",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-08-24",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-783.20",
+    "balance": "23235.39",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-08-28",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-77.18",
+    "balance": "23158.21",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-08-29",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-17.61",
+    "balance": "23140.60",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-08-30",
+    "description": "WIRE FEE",
+    "amount": "-20.79",
+    "balance": "23119.81",
+    "category": "Bank fees"
+   }
+  ]
+ },
+ "statement-06.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "Castleford & Bay Bank",
+  "account": "55103758",
+  "currency": "GBP",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "opening": "9105.29",
+  "closing": "186.60",
+  "lines": [
+   {
+    "date": "2026-11-01",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-1397.80",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-01",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-216.18",
+    "balance": "",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-11-02",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-1804.36",
+    "balance": "",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-11-03",
+    "description": "WIRE FEE",
+    "amount": "-18.99",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-11-06",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-253.65",
+    "balance": "",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-11-12",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-67.23",
+    "balance": "",
+    "category": "Software"
+   },
+   {
+    "date": "2026-11-14",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-16.40",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-11-16",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-68.71",
+    "balance": "",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-11-17",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-1119.12",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-20",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-997.72",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-24",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-4245.49",
+    "balance": "",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-11-29",
+    "description": "WIRE FEE",
+    "amount": "-28.41",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-11-29",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-189.05",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-30",
+    "description": "CUSTOMER PAYMENT ALDERSON KITCHEN JOB",
+    "amount": "1504.42",
+    "balance": "",
+    "category": "Customer payment"
+   }
+  ]
+ },
+ "statement-07.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "Volksbank Altenrode-Brunnthal",
+  "account": "DE00 0000 4870 4776 3118 00",
+  "currency": "EUR",
+  "start": "2026-06-01",
+  "end": "2026-06-30",
+  "opening": "6353.68",
+  "closing": "502.92",
+  "lines": [
+   {
+    "date": "2026-06-02",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-1792.08",
+    "balance": "4561.60",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-06-11",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-113.10",
+    "balance": "4448.50",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-06-15",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-569.06",
+    "balance": "3879.44",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-06-16",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "2429.44",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-06-19",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-23.76",
+    "balance": "2405.68",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-06-19",
+    "description": "CITY POWER AND WATER",
+    "amount": "-121.67",
+    "balance": "2284.01",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-06-21",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-310.52",
+    "balance": "1973.49",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-06-22",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "523.49",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-06-27",
+    "description": "WIRE FEE",
+    "amount": "-20.57",
+    "balance": "502.92",
+    "category": "Bank fees"
+   }
+  ]
+ },
+ "statement-08.pdf": {
+  "look": "scan",
+  "kind": "statement",
+  "bank": "Cedar Trust Bank",
+  "account": "2274429168",
+  "currency": "USD",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "opening": "17359.92",
+  "closing": "22588.77",
+  "lines": [
+   {
+    "date": "2026-11-01",
+    "description": "CITY POWER AND WATER",
+    "amount": "-253.28",
+    "balance": "17106.64",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-11-04",
+    "description": "CUSTOMER PAYMENT ALDERSON KITCHEN JOB",
+    "amount": "943.72",
+    "balance": "18050.36",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-11-07",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "7319.26",
+    "balance": "25369.62",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-11-11",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-1196.37",
+    "balance": "24173.25",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-11-12",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-57.23",
+    "balance": "24116.02",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-11-13",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-93.22",
+    "balance": "24022.80",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-11-15",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-60.28",
+    "balance": "23962.52",
+    "category": "Software"
+   },
+   {
+    "date": "2026-11-15",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "4076.64",
+    "balance": "28039.16",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-11-18",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-542.85",
+    "balance": "27496.31",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-11-20",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-81.87",
+    "balance": "27414.44",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-11-20",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-146.77",
+    "balance": "27267.67",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-11-20",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "25817.67",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-11-24",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-3202.54",
+    "balance": "22615.13",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-11-26",
+    "description": "WIRE FEE",
+    "amount": "-26.36",
+    "balance": "22588.77",
+    "category": "Bank fees"
+   }
+  ]
+ },
+ "statement-09.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "First Meridian Savings",
+  "account": "7915260553",
+  "currency": "USD",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "opening": "18668.42",
+  "closing": "21620.52",
+  "lines": [
+   {
+    "date": "2026-09-02",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-845.19",
+    "balance": "",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-09-04",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-34.12",
+    "balance": "",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-09-06",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "6287.43",
+    "balance": "",
+    "category": "Customer payment"
+   },
+   {
+    "date": "2026-09-10",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-67.25",
+    "balance": "",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-09-13",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-693.01",
+    "balance": "",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-09-14",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-1293.31",
+    "balance": "",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-09-14",
+    "description": "CITY POWER AND WATER",
+    "amount": "-116.81",
+    "balance": "",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-09-15",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-67.77",
+    "balance": "",
+    "category": "Software"
+   },
+   {
+    "date": "2026-09-16",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-4759.05",
+    "balance": "",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-09-17",
+    "description": "GULL ANCHOR GRILL",
+    "amount": "-62.34",
+    "balance": "",
+    "category": "Meals"
+   },
+   {
+    "date": "2026-09-18",
+    "description": "WIRE FEE",
+    "amount": "-16.97",
+    "balance": "",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-09-22",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-658.28",
+    "balance": "",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-09-24",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-868.35",
+    "balance": "",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-09-30",
+    "description": "DEPOSIT INVOICE 1188 HOTEL MARLOW",
+    "amount": "6147.12",
+    "balance": "",
+    "category": "Customer payment"
+   }
+  ]
+ },
+ "statement-10.pdf": {
+  "look": "digital",
+  "kind": "statement",
+  "bank": "Castleford & Bay Bank",
+  "account": "51860215",
+  "currency": "GBP",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "opening": "12324.13",
+  "closing": "-8325.84",
+  "lines": [
+   {
+    "date": "2026-11-06",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-806.32",
+    "balance": "11517.81",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-11-06",
+    "description": "SUNRISE FUEL STOP 0231",
+    "amount": "-59.91",
+    "balance": "11457.90",
+    "category": "Vehicle and fuel"
+   },
+   {
+    "date": "2026-11-07",
+    "description": "REDFERN TILE AND STONE",
+    "amount": "-1065.86",
+    "balance": "10392.04",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-07",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-931.63",
+    "balance": "9460.41",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-11-09",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "8010.41",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-11-10",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-76.21",
+    "balance": "7934.20",
+    "category": "Software"
+   },
+   {
+    "date": "2026-11-11",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-1792.30",
+    "balance": "6141.90",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-12",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-80.61",
+    "balance": "6061.29",
+    "category": "Software"
+   },
+   {
+    "date": "2026-11-14",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-1490.14",
+    "balance": "4571.15",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-15",
+    "description": "STATE SALES TAX PAYMENT",
+    "amount": "-1119.63",
+    "balance": "3451.52",
+    "category": "Taxes"
+   },
+   {
+    "date": "2026-11-17",
+    "description": "FENWICK SLOE INSURANCE PREMIUM",
+    "amount": "-328.63",
+    "balance": "3122.89",
+    "category": "Insurance"
+   },
+   {
+    "date": "2026-11-17",
+    "description": "WIRE FEE",
+    "amount": "-25.60",
+    "balance": "3097.29",
+    "category": "Bank fees"
+   },
+   {
+    "date": "2026-11-17",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-502.16",
+    "balance": "2595.13",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-11-18",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-370.23",
+    "balance": "2224.90",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-18",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-2919.42",
+    "balance": "-694.52",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-11-18",
+    "description": "PAYROLL RUN COBBLEWICK STAFF",
+    "amount": "-3786.12",
+    "balance": "-4480.64",
+    "category": "Salaries"
+   },
+   {
+    "date": "2026-11-23",
+    "description": "QUILLSTONE SOFTWARE SUBSCRIPTION",
+    "amount": "-52.79",
+    "balance": "-4533.43",
+    "category": "Software"
+   },
+   {
+    "date": "2026-11-25",
+    "description": "TRANSFER TO OWN SAVINGS ACCOUNT",
+    "amount": "-1667.39",
+    "balance": "-6200.82",
+    "category": "Own transfer"
+   },
+   {
+    "date": "2026-11-25",
+    "description": "MILLBROOK TIMBER YARD INV PAYMENT",
+    "amount": "-556.18",
+    "balance": "-6757.00",
+    "category": "Materials"
+   },
+   {
+    "date": "2026-11-26",
+    "description": "RENT WORKSHOP UNIT 7 LESSOR TRUST",
+    "amount": "-1450.00",
+    "balance": "-8207.00",
+    "category": "Rent"
+   },
+   {
+    "date": "2026-11-27",
+    "description": "BRIGHTWIRE INTERNET AUTOPAY",
+    "amount": "-103.17",
+    "balance": "-8310.17",
+    "category": "Utilities and phone"
+   },
+   {
+    "date": "2026-11-27",
+    "description": "MONTHLY ACCOUNT FEE",
+    "amount": "-15.67",
+    "balance": "-8325.84",
+    "category": "Bank fees"
+   }
+  ]
+ }
+}

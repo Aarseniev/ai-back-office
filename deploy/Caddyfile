@@ -1,0 +1,9 @@
+# HTTPS certificates are requested and renewed automatically.
+{$DOMAIN} {
+	encode gzip
+	request_body {
+		max_size 160MB
+	}
+	reverse_proxy app:8000
+	header Strict-Transport-Security "max-age=31536000"
+}

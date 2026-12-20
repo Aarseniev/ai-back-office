@@ -1,0 +1,19 @@
+{
+  "Materials": {"account": "Job Materials", "about": "goods that go into a job: wood, tile, paint, hardware, glass"},
+  "Tools and equipment": {"account": "Tools and Small Equipment", "about": "tools and machines that are kept"},
+  "Subcontractors": {"account": "Subcontractors", "about": "work of other trades and firms, for example electricians and plumbers"},
+  "Vehicle and fuel": {"account": "Automobile", "about": "fuel, van rental, car costs"},
+  "Rent": {"account": "Rent or Lease", "about": ""},
+  "Utilities and phone": {"account": "Utilities", "about": "monthly bills for power, water, internet, phone"},
+  "Software": {"account": "Software and Subscriptions", "about": "programs and subscriptions"},
+  "Office supplies": {"account": "Office Supplies", "about": "paper, toner, stationery"},
+  "Insurance": {"account": "Insurance", "about": ""},
+  "Travel": {"account": "Travel", "about": "tickets, parking, hotels"},
+  "Meals": {"account": "Meals", "about": "restaurants, cafes, food"},
+  "Bank fees": {"account": "Bank Charges", "about": ""},
+  "Salaries": {"account": "Payroll Expenses", "about": ""},
+  "Taxes": {"account": "Taxes Paid", "about": ""},
+  "Customer payment": {"account": "Sales", "about": ""},
+  "Own transfer": {"account": "Transfers", "about": ""},
+  "Other": {"account": "Uncategorized Expense", "about": ""}
+}

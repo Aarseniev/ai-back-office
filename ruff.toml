@@ -1,0 +1,9 @@
+line-length = 255
+target-version = "py314"
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "RUF", "SIM"]
+ignore = ["S608", "S311", "S110", "SIM117", "RUF001", "RUF002", "RUF012", "SIM105", "SIM108", "SIM115", "SIM102"]
+[lint.per-file-ignores]
+"tests/*" = ["S", "B"]
+"evals/*" = ["S", "B"]
+"testset/*" = ["S", "B", "E501", "F841"]

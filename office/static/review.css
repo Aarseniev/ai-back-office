@@ -1,0 +1,53 @@
+/* The review screen. The showcase page uses the same file. */
+:root {
+  --ink: #17211f; --soft: #55635f; --line: #d3dad7; --desk: #e9eeec; --paper: #fff;
+  --deep: #175e54; --deeper: #0f463e; --mark: #ffd84a; --mark-soft: #fff5cc; --bad: #a52a1c;
+  color-scheme: light;
+}
+.review { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(1rem, 2vw, 2rem); align-items: start; }
+.review .sheet { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; background: #cfd7d4; padding: clamp(.5rem, 1.4vw, 1.25rem); border-radius: 6px; }
+.review .page { position: relative; margin: 0 0 1rem; background: var(--paper); box-shadow: 0 1px 4px #17211f33; }
+.review .page:last-child { margin: 0; }
+.review .page img { display: block; width: 100%; height: auto; }
+.review .spot { position: absolute; background: var(--mark); mix-blend-mode: multiply; opacity: .5; border-radius: 2px; pointer-events: none; transition: opacity .15s; }
+.review .spot.now { opacity: 1; outline: 2px solid var(--ink); outline-offset: 1px; }
+.review .words { background: var(--paper); padding: 1.25rem; white-space: pre-wrap; font: inherit; line-height: 1.5; margin: 0; }
+.review form { display: grid; gap: 1.25rem; min-width: 0; }
+.review .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1rem; }
+.review .f { display: grid; gap: .25rem; align-content: start; min-width: 0; }
+.review .f.wide { grid-column: 1 / -1; }
+.review label, .review .name { font-size: .875rem; color: var(--soft); }
+.review :is(input, select, textarea) { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid #9aa7a3; border-radius: 4px; padding: .45rem .55rem; width: 100%; box-sizing: border-box; min-width: 0; }
+.review textarea { min-height: 4.2rem; resize: vertical; field-sizing: content; }
+.review :is(input, select, textarea):focus-visible { outline: 2px solid var(--deep); outline-offset: 1px; }
+.review .ask > :is(input, select, textarea), .review td.ask :is(input, select) { background: var(--mark-soft); border-color: #a07d00; box-shadow: inset 4px 0 0 var(--mark); padding-left: .75rem; }
+.review .why { font-size: .875rem; line-height: 1.35; margin: 0; }
+.review .take { justify-self: start; }
+.review .rows { overflow-x: auto; max-height: 26rem; overflow-y: auto; border-block: 1px solid var(--line); }
+.review table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.review th { text-align: left; font-weight: 500; font-size: .875rem; color: var(--soft); padding: .4rem .3rem; position: sticky; top: 0; background: var(--desk); z-index: 1; }
+.review td { padding: .15rem .2rem; vertical-align: top; min-width: 5.6rem; }
+.review td.description, .review td.role, .review td.company { min-width: 11rem; width: 50%; }
+.review td.choice { min-width: 9.5rem; }
+.review td.gone { min-width: 2.4rem; width: 2.4rem; }
+.review td input.num, .review .num { text-align: right; }
+.review h2 { font-size: 1.05rem; font-weight: 600; margin: 0; }
+.review .lead { margin: 0; line-height: 1.45; }
+.review .calm { background: var(--paper); padding: .8rem 1rem; border-radius: 6px; line-height: 1.45; margin: 0; }
+.review .calm.mark { background: var(--mark-soft); }
+.review .bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; position: sticky; bottom: 0; background: var(--desk); padding: .8rem 0; border-top: 1px solid var(--line); z-index: 2; }
+.review .bar .err { color: var(--bad); flex-basis: 100%; margin: 0; }
+.btn { font: inherit; font-weight: 550; color: var(--ink); background: var(--paper); border: 1px solid #8b9995; border-radius: 5px; padding: .5rem .95rem; cursor: pointer; text-decoration: none; display: inline-block; line-height: 1.3; }
+.btn:hover { border-color: var(--ink); }
+.btn.main { background: var(--deep); border-color: var(--deep); color: #fff; }
+.btn.main:hover { background: var(--deeper); }
+.btn.small { padding: .2rem .55rem; font-size: .875rem; }
+.btn:focus-visible { outline: 2px solid var(--deep); outline-offset: 2px; }
+.btn[disabled] { opacity: .55; cursor: default; }
+.review fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: contents; }
+@media (max-width: 860px) {
+  .review { grid-template-columns: minmax(0, 1fr); }
+  .review .sheet { position: static; max-height: 62vh; }
+}
+@media (max-width: 480px) { .review .fields { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .review .spot { transition: none; } }
