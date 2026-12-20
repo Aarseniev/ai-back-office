@@ -45,7 +45,7 @@ def start(ip: str) -> str:
     cols = "sha, name, source, sender, status, kind, pages, fields, as_read, issues, other, note, key1, key2, read_at, seconds, usd, done_by, version, alerted"
     with db.pool().connection() as c:
         twins = {}
-        for d in c.execute("select * from office.documents where workspace = 'template' order by id").fetchall():
+        for d in c.execute("select * from office.documents where workspace = 'template' and status in ('review', 'done') order by id").fetchall():
             new = c.execute(f"""insert into office.documents (workspace, {cols}, done_at, same_as) select %s, {cols}, case when status = 'done' then now() end, %s from office.documents where id = %s returning id""",
                             (ws, twins.get(d["same_as"]), d["id"])).fetchone()["id"]
             twins[d["id"]] = new
