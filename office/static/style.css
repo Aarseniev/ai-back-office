@@ -81,7 +81,7 @@ details[open] > summary { margin-bottom: .6rem; }
 .gate label { display: grid; gap: .25rem; }
 .gate input { font: inherit; padding: .6rem .7rem; border: 1px solid #9aa7a3; border-radius: 5px; width: 100%; }
 .gate .err { color: var(--bad); }
-#say { position: fixed; bottom: 1.2rem; left: 50%; transform: translateX(-50%); z-index: 20; max-width: calc(100vw - 2rem); }
+#say { position: fixed; top: 1rem; left: 50%; transform: translateX(-50%); z-index: 20; max-width: calc(100vw - 2rem); }
 #say:not(:empty) { background: var(--ink); color: #fff; padding: .7rem 1.1rem; border-radius: 6px; }
 
 @media (max-width: 940px) {
